@@ -1,1 +1,1 @@
-Svelte context action provides a svelte action to create context/right click menus
+Svelte context action provides a svelte action to create highly configurable context/right click menus.  
